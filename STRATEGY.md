@@ -28,3 +28,5 @@ proves it is a complete card game before a word of source is read.
 - Original name, art and card designs; everything drawn procedurally in CSS/SVG,
   no external assets, no network requests.
 - Source split by job: cards, engine, ai, render, audio, shots, main.
+
+Validated locally before submission.
